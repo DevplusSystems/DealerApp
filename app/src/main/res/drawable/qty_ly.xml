@@ -1,0 +1,19 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners
+        android:bottomLeftRadius="@dimen/spacing_medium"
+        android:bottomRightRadius="@dimen/spacing_medium"
+        android:topLeftRadius="@dimen/spacing_medium"
+        android:topRightRadius="@dimen/spacing_medium" />
+    <solid android:color="#FFFFFF" />
+
+    <stroke
+        android:width="2dp"
+        android:color="#8BAB99"
+        />
+
+    <padding
+        android:bottom="1dp"
+        android:left="1dp"
+        android:right="1dp"
+        android:top="1dp" />
+</shape>

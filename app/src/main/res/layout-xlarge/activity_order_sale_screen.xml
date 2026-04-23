@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".UI.OrderSaleScreenActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:weightSum="1"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".10"
+            android:orientation="vertical">
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight=".40"
+                android:background="@color/colorlight" />
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight=".60"
+                android:background="@color/colorlight"
+                app:popupTheme="@style/AppTheme.PopupOverlay">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+
+                    <ImageView
+                        android:id="@+id/imgback"
+                        android:layout_width="30dp"
+                        android:layout_height="25dp"
+                        android:layout_alignParentLeft="true"
+                        android:src="@drawable/icon_back" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:layout_marginLeft="50dp"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/orderdetails"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/spacing_mlarge" />
+
+                </RelativeLayout>
+
+            </androidx.appcompat.widget.Toolbar>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".90"
+            android:weightSum="1"
+            android:layout_gravity="center"
+            android:layout_marginTop="@dimen/spacing_large"
+            android:layout_marginBottom="@dimen/spacing_middle"
+            android:background="@drawable/farmerinfo_ly"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight=".90"
+                android:layout_marginLeft="@dimen/spacing_large"
+                android:layout_marginTop="@dimen/spacing_large"
+                android:layout_marginRight="@dimen/spacing_large"
+                android:orientation="vertical">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    >
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentLeft="true"
+                        android:fontFamily="@font/roboto_black"
+                        android:text="@string/orderdetails"
+                        android:layout_centerInParent="true"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/spacing_mlarge" />
+
+                    <Button
+                        android:id="@+id/btn_delet"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:paddingLeft="@dimen/spacing_middle"
+                        android:paddingRight="@dimen/spacing_middle"
+                        android:background="@drawable/button"
+                        android:backgroundTint="@color/dist"
+                        android:clickable="true"
+                        android:fontFamily="@font/roboto_black"
+                        android:gravity="center"
+                        android:text="@string/remove"
+                        android:drawableLeft="@drawable/ic_delete_forever"
+                        android:drawablePadding="@dimen/spacing_medium"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:layout_alignParentRight="true"
+                        android:textSize="@dimen/spacing_large" />
+                </RelativeLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="@dimen/spacing_medium"
+                    android:layout_marginBottom="@dimen/spacing_middle"
+                    android:background="@color/colorDivider" />
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/card_ly"
+                        android:backgroundTint="#E6EDF6F0"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="@dimen/spacing_medium"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+
+                            <!--        <RelativeLayout-->
+                            <!--            android:layout_width="match_parent"-->
+                            <!--            android:layout_height="wrap_content">-->
+
+
+                            <LinearLayout
+                                android:id="@+id/ly_userdet"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentLeft="true"
+                                android:layout_toLeftOf="@+id/qty_details"
+                                android:layout_weight="0.70"
+                                android:padding="@dimen/spacing_middle"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:id="@+id/txt_name"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/roboto_regular"
+                                    android:text="------"
+                                    android:textColor="@color/colorApp"
+                                    android:textSize="@dimen/spacing_large" />
+
+                                <LinearLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="@dimen/spacing_middle"
+                                    android:orientation="horizontal">
+
+
+                                    <TextView
+                                        android:id="@+id/txt_phone"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_gravity="center"
+                                        android:fontFamily="@font/roboto_regular"
+                                        android:text="-------"
+                                        android:textColor="@color/textcolor"
+                                        android:textSize="@dimen/spacing_large" />
+
+                                    <View
+                                        android:layout_width="1dp"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="@dimen/spacing_medium"
+                                        android:background="@color/textcolor"
+                                        android:gravity="center_vertical" />
+
+                                    <TextView
+                                        android:id="@+id/txt_cnic"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_gravity="center"
+                                        android:fontFamily="@font/roboto_regular"
+                                        android:text="----"
+                                        android:textColor="@color/textcolor"
+                                        android:textSize="@dimen/spacing_large" />
+                                </LinearLayout>
+
+                                <TextView
+                                    android:id="@+id/txt_compydetails"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="@dimen/spacing_middle"
+                                    android:fontFamily="@font/roboto_regular"
+                                    android:text="------------------------------"
+                                    android:textColor="@color/textcolor"
+                                    android:textSize="@dimen/spacing_xmiddle" />
+
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:id="@+id/qty_details"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_alignParentEnd="true"
+                                android:layout_weight="0.30"
+                                android:orientation="vertical">
+
+                                <RelativeLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent">
+
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_gravity="center"
+                                        android:gravity="center"
+                                        android:orientation="vertical"
+                                        android:padding="@dimen/spacing_medium">
+
+
+                                        <TextView
+                                            android:id="@+id/txt_trackno"
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center"
+                                            android:fontFamily="@font/roboto_medium"
+                                            android:text="-----"
+                                            android:textColor="@color/black"
+                                            android:textSize="@dimen/spacing_large" />
+
+                                        <!--                                        <TextView-->
+                                        <!--                                            android:id="@+id/txt_time"-->
+                                        <!--                                            android:layout_width="wrap_content"-->
+                                        <!--                                            android:layout_height="wrap_content"-->
+                                        <!--                                            android:layout_gravity="center"-->
+                                        <!--                                            android:fontFamily="@font/roboto_medium"-->
+                                        <!--                                            android:gravity="center"-->
+                                        <!--                                            android:text="Bags"-->
+                                        <!--                                            android:visibility="gone"-->
+                                        <!--                                            android:textColor="@color/colorApp"-->
+                                        <!--                                            android:textSize="12sp" />-->
+
+                                    </LinearLayout>
+
+
+                                </RelativeLayout>
+
+
+                            </LinearLayout>
+
+                            <!--        </RelativeLayout>-->
+
+                        </LinearLayout>
+                    </LinearLayout>
+
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/listview"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="@dimen/spacing_middle"
+                        android:layout_marginBottom="@dimen/spacing_middle"
+                        android:orientation="vertical">
+
+                    </androidx.recyclerview.widget.RecyclerView>
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight=".10"
+                android:orientation="vertical">
+
+                <Button
+                    android:id="@+id/btn_pro"
+                    android:layout_width="150dp"
+                    android:layout_height="40dp"
+                    android:layout_alignParentBottom="true"
+                    android:layout_centerInParent="true"
+                    android:layout_marginBottom="@dimen/spacing_large"
+                    android:background="@drawable/button"
+                    android:clickable="true"
+                    android:fontFamily="@font/roboto_black"
+                    android:gravity="center"
+                    android:paddingLeft="@dimen/spacing_large"
+                    android:paddingRight="@dimen/spacing_large"
+                    android:text="@string/confrimed"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/spacing_large" />
+
+            </RelativeLayout>
+
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+
+</RelativeLayout>
