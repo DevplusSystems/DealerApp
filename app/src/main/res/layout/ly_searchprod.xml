@@ -1,40 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="vertical">
+    android:layout_height="wrap_content">
+
     <LinearLayout
         android:id="@+id/ly_reslut"
-        android:layout_width="match_parent"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
         android:background="@color/white"
-        >
-
-
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
 
         <LinearLayout
             android:id="@+id/ly_searchdata"
             android:layout_width="match_parent"
-            android:layout_height="40dp"
-            android:layout_gravity="center_vertical"
-            android:layout_marginStart="@dimen/spacing_middle"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginStart="@dimen/_8sdp"
             android:gravity="center_vertical"
-            android:orientation="horizontal"
-            android:layout_marginLeft="@dimen/spacing_middle">
-
+            android:orientation="horizontal">
 
             <ImageView
-                android:layout_width="20dp"
-                android:layout_height="20dp"
-                android:layout_alignParentStart="true"
-                android:layout_marginStart="@dimen/spacing_middle"
-                android:layout_marginTop="@dimen/spacing_middle"
-                android:layout_marginEnd="@dimen/spacing_middle"
-                android:layout_marginBottom="@dimen/spacing_middle"
-                android:src="@drawable/search"
-                android:layout_alignParentLeft="true" />
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:layout_margin="@dimen/_8sdp"
+                android:src="@drawable/search" />
 
             <TextView
                 android:id="@+id/txt_compy"
@@ -44,19 +36,16 @@
                 android:gravity="center_vertical"
                 android:text="---"
                 android:textColor="@color/black"
-                android:textSize="12sp" />
-
-
+                android:textSize="@dimen/_12ssp" />
 
             <View
-                android:layout_width="1dp"
-                android:layout_height="20dp"
-                android:layout_marginLeft="@dimen/spacing_medium"
-                android:layout_marginTop="@dimen/spacing_small"
-                android:layout_marginRight="@dimen/spacing_medium"
-                android:layout_marginBottom="@dimen/spacing_small"
-                android:background="@color/linedivider"
-                android:gravity="center_vertical" />
+                android:layout_width="@dimen/_1sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:layout_marginStart="@dimen/_8sdp"
+                android:layout_marginTop="@dimen/_4sdp"
+                android:layout_marginEnd="@dimen/_8sdp"
+                android:layout_marginBottom="@dimen/_4sdp"
+                android:background="@color/linedivider" />
 
             <TextView
                 android:id="@+id/txt_type"
@@ -66,19 +55,16 @@
                 android:gravity="center_vertical"
                 android:text="---"
                 android:textColor="@color/black"
-                android:textSize="12sp" />
-
-
+                android:textSize="@dimen/_12ssp" />
 
             <View
-                android:layout_width="1dp"
-                android:layout_height="20dp"
-                android:layout_marginLeft="@dimen/spacing_medium"
-                android:layout_marginTop="@dimen/spacing_small"
-                android:layout_marginRight="@dimen/spacing_medium"
-                android:layout_marginBottom="@dimen/spacing_small"
-                android:background="@color/linedivider"
-                android:gravity="center_vertical" />
+                android:layout_width="@dimen/_1sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:layout_marginStart="@dimen/_8sdp"
+                android:layout_marginTop="@dimen/_4sdp"
+                android:layout_marginEnd="@dimen/_8sdp"
+                android:layout_marginBottom="@dimen/_4sdp"
+                android:background="@color/linedivider" />
 
             <TextView
                 android:id="@+id/txt_crop"
@@ -88,18 +74,16 @@
                 android:gravity="center_vertical"
                 android:text="---"
                 android:textColor="@color/black"
-                android:textSize="12sp" />
-
+                android:textSize="@dimen/_12ssp" />
 
             <View
-                android:layout_width="1dp"
-                android:layout_height="20dp"
-                android:layout_marginLeft="@dimen/spacing_medium"
-                android:layout_marginTop="@dimen/spacing_small"
-                android:layout_marginRight="@dimen/spacing_medium"
-                android:layout_marginBottom="@dimen/spacing_small"
-                android:background="@color/linedivider"
-                android:gravity="center_vertical" />
+                android:layout_width="@dimen/_1sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:layout_marginStart="@dimen/_8sdp"
+                android:layout_marginTop="@dimen/_4sdp"
+                android:layout_marginEnd="@dimen/_8sdp"
+                android:layout_marginBottom="@dimen/_4sdp"
+                android:background="@color/linedivider" />
 
             <TextView
                 android:id="@+id/txt_stock"
@@ -109,10 +93,9 @@
                 android:gravity="center_vertical"
                 android:text="---"
                 android:textColor="@color/black"
-                android:textSize="12sp" />
+                android:textSize="@dimen/_12ssp" />
 
         </LinearLayout>
 
-
     </LinearLayout>
-</LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

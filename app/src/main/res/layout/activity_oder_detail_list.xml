@@ -1,64 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".UI.OderDetailListActivity">
+    tools:context="com.fsrd.dealer.presentation.ui.OrderDetailListFragment">
 
+    <!-- Guidelines -->
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_start"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.05" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_end"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.95" />
 
     <LinearLayout
         android:id="@+id/ly_header"
-        android:layout_width="match_parent"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
 
-        <LinearLayout
+        <View
+            android:id="@+id/status_bar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_40sdp"
+            android:background="@color/colorlight" />
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical">
+            android:background="@color/colorlight"
+            app:popupTheme="@style/AppTheme.PopupOverlay">
 
-
-            <View
+            <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="match_parent"
-                android:layout_height="40dp"
-                android:background="@color/colorlight" />
+                android:layout_height="wrap_content">
 
-            <androidx.appcompat.widget.Toolbar
-                android:id="@+id/toolbar"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="@color/colorlight"
-                app:popupTheme="@style/AppTheme.PopupOverlay">
+                <ImageView
+                    android:id="@+id/imgback"
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_25sdp"
+                    android:src="@drawable/icon_back"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
 
-                <RelativeLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content">
-
-
-                    <ImageView
-                        android:id="@+id/imgback"
-                        android:layout_width="30dp"
-                        android:layout_height="25dp"
-                        android:layout_alignParentLeft="true"
-                        android:src="@drawable/icon_back" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_centerInParent="true"
-                        android:layout_marginLeft="50dp"
-                        android:fontFamily="@font/roboto_medium"
-                        android:text="@string/orderlist"
-                        android:textColor="@color/black"
-                        android:textSize="18sp" />
-
-                </RelativeLayout>
-
-            </androidx.appcompat.widget.Toolbar>
-
-
-        </LinearLayout>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_50sdp"
+                    android:fontFamily="@font/roboto_medium"
+                    android:text="@string/orderlist"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_18ssp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.appcompat.widget.Toolbar>
 
         <LinearLayout
             android:id="@+id/ly_prodlist"
@@ -71,10 +81,7 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_gravity="center"
-                android:background="@color/colorlight"
-
-                android:backgroundTint="#F5FFF5"
+                android:background="#F5FFF5"
                 android:gravity="center"
                 android:orientation="horizontal">
 
@@ -82,259 +89,181 @@
                     android:id="@+id/ly_pending"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_gravity="center"
                     android:layout_weight="1"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="@dimen/spacing_large">
+                    android:padding="@dimen/_16sdp">
 
-                    <LinearLayout
+                    <TextView
+                        android:id="@+id/txt_pend"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:fontFamily="@font/roboto_black"
+                        android:text="@string/pending"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_16ssp" />
 
-
-                        <TextView
-                            android:id="@+id/txt_pend"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:fontFamily="@font/roboto_black"
-                            android:text="@string/pending"
-                            android:textColor="@color/black"
-                            android:textSize="16sp" />
-
-                        <View
-                            android:id="@+id/fr_view"
-                            android:layout_width="match_parent"
-                            android:layout_height="3dp"
-                            android:layout_marginTop="@dimen/spacing_small"
-                            android:background="@drawable/bottomview"
-                            android:visibility="gone" />
-
-
-                    </LinearLayout>
-
-
+                    <View
+                        android:id="@+id/fr_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_3sdp"
+                        android:layout_marginTop="@dimen/_4sdp"
+                        android:background="@drawable/bottomview"
+                        android:visibility="gone" />
                 </LinearLayout>
 
                 <View
-                    android:layout_width="2dp"
+                    android:layout_width="@dimen/_2sdp"
                     android:layout_height="match_parent"
-                    android:background="@color/linedivider">
-
-                </View>
+                    android:background="@color/linedivider" />
 
                 <LinearLayout
                     android:id="@+id/ly_confr"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_gravity="center"
-                    android:layout_marginRight="@dimen/spacing_middle"
                     android:layout_weight="1"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="@dimen/spacing_large">
+                    android:padding="@dimen/_16sdp">
 
-                    <LinearLayout
+                    <TextView
+                        android:id="@+id/txt_histy"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:fontFamily="@font/roboto_black"
+                        android:text="@string/history"
+                        android:textColor="@color/colorDivider"
+                        android:textSize="@dimen/_16ssp" />
 
-                        <TextView
-                            android:id="@+id/txt_histy"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:fontFamily="@font/roboto_black"
-                            android:text="@string/history"
-                            android:textColor="@color/colorDivider"
-                            android:textSize="16sp" />
-
-                        <View
-                            android:id="@+id/confr_view"
-                            android:layout_width="match_parent"
-                            android:layout_height="3dp"
-                            android:layout_marginTop="@dimen/spacing_small"
-                            android:background="@color/colorDivider"
-                            android:visibility="gone" />
-                    </LinearLayout>
-
-
+                    <View
+                        android:id="@+id/confr_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_3sdp"
+                        android:layout_marginTop="@dimen/_4sdp"
+                        android:background="@color/colorDivider"
+                        android:visibility="gone" />
                 </LinearLayout>
-
-
             </LinearLayout>
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_gravity="center"
-                android:layout_marginLeft="@dimen/spacing_large"
-                android:layout_marginTop="@dimen/spacing_large"
+                android:layout_marginStart="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_16sdp"
+                android:layout_marginEnd="@dimen/_16sdp"
                 android:gravity="center"
                 android:orientation="horizontal">
 
                 <LinearLayout
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginRight="@dimen/spacing_middle"
                     android:layout_weight="1"
                     android:gravity="center"
                     android:orientation="vertical">
 
-                    <LinearLayout
+                    <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:fontFamily="@font/roboto_black"
+                        android:text="@string/orderlist"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_16ssp" />
 
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:fontFamily="@font/roboto_black"
-                            android:text="@string/orderlist"
-                            android:textColor="@color/black"
-                            android:textSize="16sp" />
-
-
-                        <View
-                            android:layout_width="wrap_content"
-                            android:layout_height="3dp"
-                            android:layout_marginTop="@dimen/spacing_small"
-                            android:layout_marginRight="@dimen/spacing_mlarge"
-                            android:background="@drawable/bottomview" />
-
-
-                    </LinearLayout>
-
-
+                    <View
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_3sdp"
+                        android:layout_marginTop="@dimen/_4sdp"
+                        android:background="@drawable/bottomview" />
                 </LinearLayout>
 
                 <LinearLayout
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginRight="@dimen/spacing_middle"
                     android:layout_weight="1"
-                    android:gravity="center"
-                    android:orientation="vertical">
-
-
-                </LinearLayout>
-
+                    android:orientation="vertical" />
 
                 <LinearLayout
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginLeft="@dimen/spacing_middle"
                     android:layout_weight="1"
-                    android:gravity="center"
-                    android:orientation="vertical">
-
-
-                </LinearLayout>
-
-
+                    android:orientation="vertical" />
             </LinearLayout>
-
-
         </LinearLayout>
-
-
     </LinearLayout>
 
-    <RelativeLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_above="@+id/ly_page"
-        android:layout_below="@+id/ly_header"
-        android:orientation="vertical">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/listview"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/_16sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:layout_marginEnd="@dimen/_16sdp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@+id/ly_page"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ly_header" />
 
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/ly_notfound"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/ly_page"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ly_header">
 
-        <androidx.recyclerview.widget.RecyclerView
-            android:id="@+id/listview"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginLeft="@dimen/spacing_mlarge"
-            android:layout_marginTop="@dimen/spacing_middle"
-            android:layout_marginRight="@dimen/spacing_mlarge"
-            android:layout_marginBottom="@dimen/spacing_middle"
-            android:orientation="vertical"
-            android:visibility="gone">
+        <ImageView
+            android:id="@+id/notfound_image"
+            android:layout_width="@dimen/_200sdp"
+            android:layout_height="@dimen/_200sdp"
+            android:src="@drawable/notfound"
+            app:layout_constraintBottom_toTopOf="@+id/nofound_text"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
 
-        </androidx.recyclerview.widget.RecyclerView>
-
-        <!--    <ProgressBar-->
-        <!--        android:id="@+id/idPBLoading"-->
-        <!--        android:layout_width="match_parent"-->
-        <!--        android:layout_height="wrap_content"-->
-        <!--        android:layout_centerVertical="true"-->
-        <!--        -->
-        <!--        -->
-        <!--        />-->
-
-        <RelativeLayout
-            android:id="@+id/ly_notfound"
+        <TextView
+            android:id="@+id/nofound_text"
             android:layout_width="wrap_content"
-            android:layout_height="match_parent"
-            android:orientation="vertical">
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_16sdp"
+            android:fontFamily="@font/roboto_black"
+            android:text="@string/nofound"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_20ssp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@+id/sorry_text"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/notfound_image" />
 
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_centerInParent="true"
-                android:gravity="center"
-                android:orientation="vertical">
-
-                <ImageView
-                    android:layout_width="200dp"
-                    android:layout_height="200dp"
-                    android:layout_gravity="center"
-                    android:src="@drawable/notfound">
-
-                </ImageView>
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginLeft="@dimen/spacing_middle"
-                    android:layout_marginTop="@dimen/spacing_large"
-                    android:fontFamily="@font/roboto_black"
-                    android:text="@string/nofound"
-                    android:textColor="@color/black"
-                    android:textSize="20sp"
-                    android:textStyle="bold" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginLeft="@dimen/spacing_middle"
-                    android:layout_marginTop="@dimen/spacing_middle"
-                    android:fontFamily="@font/roboto_regular"
-                    android:text="@string/sorry"
-                    android:textColor="@color/black"
-                    android:textSize="11dp"
-                    android:textStyle="bold" />
-            </LinearLayout>
-        </RelativeLayout>
-
-        <!--we are adding progress bar
-              for the purpose of loading-->
-
-
-    </RelativeLayout>
-
+        <TextView
+            android:id="@+id/sorry_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:fontFamily="@font/roboto_regular"
+            android:text="@string/sorry"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_11ssp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/nofound_text" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
 
     <LinearLayout
         android:id="@+id/ly_page"
         android:layout_width="wrap_content"
-        android:layout_height="@dimen/spacing_xmlarge"
-        android:layout_alignParentBottom="true"
-        android:layout_centerInParent="true"
-        android:layout_gravity="center"
+        android:layout_height="@dimen/_50sdp"
+        android:layout_marginBottom="@dimen/_16sdp"
+        android:gravity="center"
+        android:orientation="horizontal"
         android:visibility="gone"
-        android:layout_marginTop="@dimen/spacing_large"
-        android:layout_marginBottom="@dimen/spacing_large"
-        android:gravity="center">
-
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
 
         <LinearLayout
             android:id="@+id/ly_prev"
@@ -342,93 +271,68 @@
             android:layout_height="wrap_content"
             android:orientation="horizontal">
 
-
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_gravity="center"
-                android:layout_marginRight="@dimen/spacing_middle"
-                android:layout_marginBottom="2dp"
+                android:layout_marginEnd="@dimen/_8sdp"
                 android:fontFamily="@font/roboto_medium"
                 android:text="@string/prev"
                 android:textColor="@color/colorApp"
-                android:textSize="12dp"
-                android:textStyle="bold">
-
-            </TextView>
+                android:textSize="@dimen/_12ssp"
+                android:textStyle="bold" />
 
             <ImageView
                 android:id="@+id/iv_prev"
-                android:layout_width="@dimen/spacing_mxlarge"
-                android:layout_height="@dimen/spacing_mxxlarge"
-                android:layout_marginRight="@dimen/spacing_middle"
+                android:layout_width="@dimen/_24sdp"
+                android:layout_height="@dimen/_24sdp"
+                android:layout_marginEnd="@dimen/_8sdp"
                 android:src="@drawable/arrowleft"
                 app:tint="@color/colorApp" />
-
-
         </LinearLayout>
 
         <LinearLayout
-            android:layout_width="100dp"
-            android:layout_height="@dimen/spacing_xlarge"
-            android:layout_alignParentRight="true"
-            android:layout_centerInParent="true"
-            android:layout_marginRight="@dimen/spacing_middle"
+            android:layout_width="@dimen/_100sdp"
+            android:layout_height="@dimen/_40sdp"
             android:background="@drawable/roundbg"
             android:gravity="center"
             android:orientation="horizontal"
-            android:padding="@dimen/spacing_medium">
-
+            android:padding="@dimen/_8sdp">
 
             <TextView
                 android:id="@+id/txt_tpage"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_gravity="center"
-                android:backgroundTint="@color/white"
                 android:fontFamily="@font/roboto_medium"
                 android:gravity="center"
-                android:padding="@dimen/spacing_small"
+                android:padding="@dimen/_4sdp"
                 android:text="00"
                 android:textAlignment="center"
                 android:textColor="@color/black"
-                android:textSize="12sp" />
-
-
+                android:textSize="@dimen/_12ssp" />
         </LinearLayout>
 
         <LinearLayout
             android:id="@+id/ly_next"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_centerHorizontal="true"
-            android:layout_centerVertical="true"
             android:orientation="horizontal">
-
 
             <ImageView
                 android:id="@+id/iv_next"
-                android:layout_width="@dimen/spacing_mxlarge"
-                android:layout_height="@dimen/spacing_mxxlarge"
-                android:layout_marginRight="@dimen/spacing_medium"
+                android:layout_width="@dimen/_24sdp"
+                android:layout_height="@dimen/_24sdp"
+                android:layout_marginEnd="@dimen/_8sdp"
                 android:src="@drawable/arrowright"
                 app:tint="@color/colorApp" />
-
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_gravity="center"
-                android:layout_marginBottom="2dp"
                 android:fontFamily="@font/roboto_medium"
                 android:text="@string/next"
                 android:textColor="@color/colorApp"
-                android:textSize="12dp"
-                android:textStyle="bold">
-
-            </TextView>
-
-
+                android:textSize="@dimen/_12ssp"
+                android:textStyle="bold" />
         </LinearLayout>
     </LinearLayout>
 
@@ -436,15 +340,12 @@
         android:id="@+id/sync"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_alignParentRight="true"
-        android:layout_alignParentBottom="true"
-        android:layout_gravity="end"
-        android:layout_marginEnd="@dimen/spacing_large"
-        android:layout_marginBottom="@dimen/spacing_mxxlarge"
+        android:layout_marginEnd="@dimen/_16sdp"
+        android:layout_marginBottom="@dimen/_24sdp"
         android:src="@drawable/ic_cloud_sync"
         android:visibility="gone"
         app:fabSize="normal"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
-</RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

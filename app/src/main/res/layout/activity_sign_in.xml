@@ -1,315 +1,276 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/login_bg"
-    tools:context="com.fsrd.dealer.UI.SignInActivity">
+    tools:context="com.fsrd.dealer.presentation.ui.SignInFragment">
 
-
-    <LinearLayout
-        android:id="@+id/l1"
-        android:layout_width="match_parent"
+    <!-- Guidelines -->
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_start"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.08" />
 
-        <ImageView
-            android:layout_width="150dp"
-            android:layout_height="140dp"
-            android:layout_gravity="center"
-            android:layout_marginTop="@dimen/spacing_xmlarge"
-            app:srcCompat="@drawable/icon_applogin" />
-    </LinearLayout>
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_end"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.92" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_top"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.08" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_bottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.92" />
+
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="@dimen/_150sdp"
+        android:layout_height="@dimen/_140sdp"
+        android:layout_marginTop="@dimen/_16sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/icon_applogin" />
 
     <ScrollView
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_above="@+id/btn"
-        android:layout_below="@+id/l1">
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/_16sdp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toTopOf="@+id/btn"
+        app:layout_constraintEnd_toEndOf="@id/guideline_end"
+        app:layout_constraintStart_toStartOf="@id/guideline_start"
+        app:layout_constraintTop_toBottomOf="@+id/logo">
 
         <LinearLayout
             android:id="@+id/rly"
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:layout_marginLeft="@dimen/spacing_mxlarge"
-            android:layout_marginTop="@dimen/spacing_mxlarge"
-            android:layout_marginRight="@dimen/spacing_mxlarge"
+            android:layout_height="wrap_content"
             android:orientation="vertical">
-
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-
                 android:orientation="vertical">
 
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/roboto_light"
+                    android:text="@string/welcome"
+                    android:textAllCaps="false"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_14ssp"
+                    android:textStyle="bold" />
 
                 <LinearLayout
-                    android:layout_width="match_parent"
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:orientation="vertical">
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:fontFamily="@font/roboto_light"
-                        android:text="@string/welcome"
-                        android:textAllCaps="false"
-                        android:textColor="@color/black"
-                        android:textSize="@dimen/spacing_smlarge"
-                        android:textStyle="bold">
-
-                    </TextView>
-
-                    <LinearLayout
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_gravity="center"
-                            android:fontFamily="@font/roboto_black"
-                            android:text="@string/dealer"
-                            android:textAllCaps="true"
-                            android:textColor="@color/colorApp"
-                            android:textSize="@dimen/spacing_xlarge"
-                            android:textStyle="bold">
-
-                        </TextView>
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_gravity="center"
-                            android:layout_marginLeft="@dimen/spacing_medium"
-                            android:fontFamily="@font/roboto_black"
-                            android:text="@string/app"
-                            android:textAllCaps="true"
-                            android:textColor="@color/black"
-                            android:textSize="@dimen/spacing_xlarge"
-                            android:textStyle="bold">
-
-                        </TextView>
-                    </LinearLayout>
-
-
-                </LinearLayout>
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/spacing_middle"
-                    android:gravity="center"
+                    android:layout_marginTop="@dimen/_4sdp"
                     android:orientation="horizontal">
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginRight="@dimen/spacing_medium"
-                        android:fontFamily="@font/roboto_medium"
-                        android:text="@string/signin"
-                        android:textColor="@color/textcolor"
-                        android:textSize="@dimen/spacing_large">
-
-                    </TextView>
-
-                    <View
-                        android:layout_width="match_parent"
-                        android:layout_height="1dp"
-                        android:background="@color/lindivider" />
-                </LinearLayout>
-
-                <LinearLayout
-                    android:id="@+id/ly_login"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/spacing_mxlarge"
-                    android:orientation="vertical">
-
+                        android:fontFamily="@font/roboto_black"
+                        android:text="@string/dealer"
+                        android:textAllCaps="true"
+                        android:textColor="@color/colorApp"
+                        android:textSize="@dimen/_18ssp"
+                        android:textStyle="bold" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginBottom="@dimen/spacing_middle"
-                        android:fontFamily="@font/roboto_medium"
-                        android:text="@string/registr"
-                        android:textAlignment="center"
+                        android:layout_marginStart="@dimen/_8sdp"
+                        android:fontFamily="@font/roboto_black"
+                        android:text="@string/app"
+                        android:textAllCaps="true"
                         android:textColor="@color/black"
-                        android:textSize="13sp"
-
-                        />
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="@dimen/spacing_xxlarge"
-                        android:background="@drawable/card_ly"
-                        android:orientation="vertical">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="match_parent"
-                            android:layout_marginEnd="@dimen/spacing_medium"
-                            android:gravity="center"
-                            android:orientation="horizontal">
-
-                            <EditText
-                                android:id="@+id/etemail"
-                                android:layout_width="0dp"
-                                android:layout_height="match_parent"
-                                android:layout_weight="0.90"
-                                android:backgroundTint="@color/white"
-                                android:fontFamily="@font/roboto_regular"
-                                android:hint="@string/mailid"
-                                android:inputType="textEmailAddress"
-                                android:maxLength="100"
-                                android:maxLines="1"
-                                android:paddingLeft="@dimen/spacing_large"
-                                android:singleLine="true"
-                                android:text=""
-                                android:textColor="@color/black"
-                                android:textColorHint="@color/textcolor"
-                                android:textSize="@dimen/spacing_large" />
-
-                            <ImageView
-                                android:layout_width="0dp"
-                                android:layout_height="25dp"
-                                android:layout_marginRight="@dimen/spacing_middle"
-                                android:layout_weight="0.10"
-                                android:src="@drawable/ic_mail"></ImageView>
-
-                        </LinearLayout>
-                    </LinearLayout>
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="@dimen/spacing_middle"
-                        android:layout_marginBottom="@dimen/spacing_middle"
-                        android:fontFamily="@font/roboto_medium"
-                        android:text="@string/Passward"
-                        android:textAlignment="center"
-                        android:textColor="@color/black"
-                        android:textSize="13sp"
-
-                        />
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="@dimen/spacing_xxlarge"
-                        android:background="@drawable/card_ly">
-
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="match_parent"
-                            android:layout_marginEnd="@dimen/spacing_medium"
-                            android:gravity="center"
-                            android:orientation="horizontal">
-
-                            <EditText
-                                android:id="@+id/etpassword"
-                                android:layout_width="0dp"
-                                android:layout_height="match_parent"
-                                android:layout_weight="0.90"
-                                android:backgroundTint="@color/white"
-                                android:fontFamily="@font/roboto_regular"
-                                android:hint="@string/etpwd"
-                                android:inputType="textPassword"
-                                android:maxLength="100"
-                                android:maxLines="1"
-                                android:paddingLeft="@dimen/spacing_large"
-                                android:singleLine="true"
-                                android:textColor="@color/black"
-                                android:textColorHint="@color/textcolor"
-                                android:textSize="@dimen/spacing_large" />
-
-                            <ImageView
-                                android:id="@+id/show_pass_btn"
-                                android:layout_width="0dp"
-                                android:layout_height="25dp"
-                                android:layout_marginRight="@dimen/spacing_middle"
-                                android:layout_weight="0.10"
-                                android:onClick="ShowHidePass"
-                                android:src="@drawable/ic_visibility"></ImageView>
-
-                            <!--                         <ImageView-->
-                            <!--                             android:id="@+id/show_pass_btn"-->
-                            <!--                             android:layout_width="wrap_content"-->
-                            <!--                             android:layout_height="wrap_content"-->
-                            <!--                             android:layout_alignParentRight="true"-->
-                            <!--                             android:layout_margin="@dimen/spacing_middle"-->
-                            <!--                             android:layout_marginEnd="8dp"-->
-                            <!--                             android:alpha=".5"-->
-                            <!--                             android:onClick="ShowHidePass"-->
-                            <!--                             android:padding="5dp"-->
-                            <!--                             android:src="@drawable/eye_pwdd"-->
-                            <!--                             app:layout_constraintBottom_toBottomOf="parent"-->
-                            <!--                             app:layout_constraintEnd_toEndOf="@+id/laypass"-->
-                            <!--                             app:layout_constraintTop_toTopOf="@+id/edit_password"-->
-                            <!--                             tools:ignore="UnknownId" />-->
-
-
-                        </LinearLayout>
-
-                    </LinearLayout>
+                        android:textSize="@dimen/_18ssp"
+                        android:textStyle="bold" />
                 </LinearLayout>
-
-                <RelativeLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/spacing_large">
-
-                    <CheckBox
-                        android:id="@+id/mucheck"
-                        android:layout_width="wrap_content"
-                        android:layout_height="@dimen/spacing_mlarge"
-                        android:layout_alignParentStart="true"
-                        android:fontFamily="@font/roboto_regular"
-                        android:text="@string/remeber"
-                        android:textAllCaps="false"
-                        android:textColor="@color/black"
-                        android:textSize="13sp" />
-
-
-                    <ImageView
-                        android:id="@+id/txt_forget"
-                        android:layout_width="wrap_content"
-                        android:layout_height="@dimen/spacing_large"
-                        android:layout_alignParentEnd="true"
-                        android:fontFamily="@font/roboto_regular"
-                        android:src="@drawable/forget"
-                        android:text="@string/forgot_password"
-                        android:textSize="13sp" />
-
-
-                </RelativeLayout>
-
 
             </LinearLayout>
 
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_12sdp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
 
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:fontFamily="@font/roboto_medium"
+                    android:text="@string/signin"
+                    android:textColor="@color/textcolor"
+                    android:textSize="@dimen/_16ssp" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1"
+                    android:background="@color/lindivider" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/ly_login"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_24sdp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/_8sdp"
+                    android:fontFamily="@font/roboto_medium"
+                    android:text="@string/registr"
+                    android:textAlignment="center"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_13ssp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_50sdp"
+                    android:background="@drawable/card_ly"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingEnd="@dimen/_8sdp">
+
+                    <EditText
+                        android:id="@+id/etemail"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:backgroundTint="@color/white"
+                        android:fontFamily="@font/roboto_regular"
+                        android:hint="@string/mailid"
+                        android:inputType="textEmailAddress"
+                        android:maxLength="100"
+                        android:maxLines="1"
+                        android:paddingStart="@dimen/_16sdp"
+                        android:singleLine="true"
+                        android:text=""
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/textcolor"
+                        android:textSize="@dimen/_16ssp" />
+
+                    <ImageView
+                        android:layout_width="@dimen/_25sdp"
+                        android:layout_height="@dimen/_25sdp"
+                        android:layout_marginStart="@dimen/_8sdp"
+                        android:src="@drawable/ic_mail" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:layout_marginBottom="@dimen/_8sdp"
+                    android:fontFamily="@font/roboto_medium"
+                    android:text="@string/Passward"
+                    android:textAlignment="center"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_13ssp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_50sdp"
+                    android:background="@drawable/card_ly"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingEnd="@dimen/_8sdp">
+
+                    <EditText
+                        android:id="@+id/etpassword"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:backgroundTint="@color/white"
+                        android:fontFamily="@font/roboto_regular"
+                        android:hint="@string/etpwd"
+                        android:inputType="textPassword"
+                        android:maxLength="100"
+                        android:maxLines="1"
+                        android:paddingStart="@dimen/_16sdp"
+                        android:singleLine="true"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/textcolor"
+                        android:textSize="@dimen/_16ssp" />
+
+                    <ImageView
+                        android:id="@+id/show_pass_btn"
+                        android:layout_width="@dimen/_25sdp"
+                        android:layout_height="@dimen/_25sdp"
+                        android:layout_marginStart="@dimen/_8sdp"
+                        android:onClick="ShowHidePass"
+                        android:src="@drawable/ic_visibility" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_16sdp">
+
+                <CheckBox
+                    android:id="@+id/mucheck"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/roboto_regular"
+                    android:text="@string/remeber"
+                    android:textAllCaps="false"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_13ssp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:id="@+id/txt_forget"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_16sdp"
+                    android:fontFamily="@font/roboto_regular"
+                    android:src="@drawable/forget"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
         </LinearLayout>
-
-
     </ScrollView>
 
     <Button
         android:id="@+id/btn"
-        android:layout_width="match_parent"
-        android:layout_height="@dimen/spacing_xmlarge"
-        android:layout_alignParentBottom="true"
-        android:layout_marginLeft="@dimen/header_height"
-        android:layout_marginRight="@dimen/header_height"
-        android:layout_marginBottom="@dimen/spacing_large"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/_50sdp"
+        android:layout_marginStart="@dimen/_16sdp"
+        android:layout_marginEnd="@dimen/_16sdp"
+        android:layout_marginBottom="@dimen/_16sdp"
         android:background="@drawable/button"
         android:clickable="true"
         android:fontFamily="@font/roboto_black"
         android:gravity="center"
         android:text="@string/login"
-        android:textColor="@color/white" />
+        android:textColor="@color/white"
+        android:textSize="@dimen/_16ssp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/guideline_end"
+        app:layout_constraintStart_toStartOf="@id/guideline_start" />
 
-
-</RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

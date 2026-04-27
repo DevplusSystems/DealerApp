@@ -5,6 +5,5 @@
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
     android:textColor="@color/black"
-    android:padding="@dimen/spacing_middle"
-    android:textSize="13dp"
-    />
+    android:padding="@dimen/_8sdp"
+    android:textSize="@dimen/_13ssp" />

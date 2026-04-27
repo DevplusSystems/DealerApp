@@ -5,9 +5,6 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.SharedPreferences.Editor;
 
-import com.fsrd.dealer.UI.SignInActivity;
-
-
 public class SessionManager {
     // Shared Preferences
     private SharedPreferences pref;
@@ -108,16 +105,7 @@ public class SessionManager {
         editor.clear();
         editor.commit();
 
-
-        // After logout redirect user to Loing Activity
-        Intent i = new Intent(_context, SignInActivity.class);
-        // Closing all the Requests
-        i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-        i.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TASK);
-
-        // Staring Login Activity
-        _context.startActivity(i);
-        // Add new Flag to start new Activity
+        // Navigation handled by MainActivityNew with Navigation Graph
         return true;
     }
 
