@@ -45,6 +45,13 @@
         <action
             android:id="@+id/action_mainFragment_to_orderDetailListFragment"
             app:destination="@id/orderDetailListFragment" />
+        <!-- ADD THIS -->
+        <action
+            android:id="@+id/action_mainFragment_to_signInFragment"
+            app:destination="@id/signInFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+
     </fragment>
 
     <fragment
@@ -130,6 +137,10 @@
         <action
             android:id="@+id/action_orderSaleScreenFragment_to_confirmationFragment"
             app:destination="@id/confirmationFragment" />
+        <!-- ADD THIS -->
+        <action
+            android:id="@+id/action_orderSaleScreenFragment_to_orderDetailListFragment"
+            app:destination="@id/orderDetailListFragment" />
     </fragment>
 
     <fragment
@@ -141,5 +152,6 @@
             android:id="@+id/action_confirmationFragment_to_orderDetailListFragment"
             app:destination="@id/orderDetailListFragment" />
     </fragment>
+
 
 </navigation>
