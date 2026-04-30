@@ -89,6 +89,7 @@
             android:layout_height="match_parent">
 
             <ImageView
+                android:id="@+id/notfound_image"
                 android:layout_width="@dimen/_150sdp"
                 android:layout_height="@dimen/_150sdp"
                 android:src="@drawable/notfound"
@@ -98,6 +99,7 @@
                 app:layout_constraintTop_toTopOf="parent" />
 
             <TextView
+                android:id="@+id/nofound_text"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/_12sdp"
@@ -109,6 +111,7 @@
                 app:layout_constraintTop_toBottomOf="@id/notfound_image" />
 
             <TextView
+                android:id="@+id/sorry_text"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/_6sdp"

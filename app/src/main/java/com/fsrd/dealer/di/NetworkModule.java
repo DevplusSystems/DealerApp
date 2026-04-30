@@ -1,5 +1,6 @@
 package com.fsrd.dealer.di;
 
+import com.fsrd.dealer.BuildConfig;
 import com.fsrd.dealer.data.remote.api.ApiService;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -21,8 +22,6 @@ import retrofit2.converter.gson.GsonConverterFactory;
 @InstallIn(SingletonComponent.class)
 public class NetworkModule {
 
-    private static final String BASE_URL = "https://sms.federalseed.gov.pk/api/"; // Replace with actual base URL
-
     @Provides
     @Singleton
     public Gson provideGson() {
@@ -35,6 +34,7 @@ public class NetworkModule {
     @Singleton
     public HttpLoggingInterceptor provideLoggingInterceptor() {
         HttpLoggingInterceptor interceptor = new HttpLoggingInterceptor();
+        // Enable logging for both debug and release to troubleshoot server errors
         interceptor.setLevel(HttpLoggingInterceptor.Level.BODY);
         return interceptor;
     }
@@ -44,6 +44,15 @@ public class NetworkModule {
     public OkHttpClient provideOkHttpClient(HttpLoggingInterceptor loggingInterceptor) {
         return new OkHttpClient.Builder()
                 .addInterceptor(loggingInterceptor)
+                .addInterceptor(chain -> {
+                    okhttp3.Request original = chain.request();
+                    okhttp3.Request request = original.newBuilder()
+                            .header("Content-Type", "application/json")
+                            .header("Accept", "application/json")
+                            .method(original.method(), original.body())
+                            .build();
+                    return chain.proceed(request);
+                })
                 .connectTimeout(30, TimeUnit.SECONDS)
                 .readTimeout(30, TimeUnit.SECONDS)
                 .writeTimeout(30, TimeUnit.SECONDS)
@@ -54,7 +63,7 @@ public class NetworkModule {
     @Singleton
     public Retrofit provideRetrofit(OkHttpClient okHttpClient, Gson gson) {
         return new Retrofit.Builder()
-                .baseUrl(BASE_URL)
+                .baseUrl(BuildConfig.BASE_URL)
                 .client(okHttpClient)
                 .addConverterFactory(GsonConverterFactory.create(gson))
                 .build();

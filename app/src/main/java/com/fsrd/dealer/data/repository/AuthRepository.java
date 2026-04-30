@@ -46,6 +46,14 @@ public class AuthRepository {
                     }
                 } else {
                     String errorMsg = getErrorMessage(response.code());
+                    if (response.errorBody() != null) {
+                        try {
+                            String errorBody = response.errorBody().string();
+                            android.util.Log.e("AuthRepository", "Error response: " + errorBody);
+                        } catch (Exception e) {
+                            android.util.Log.e("AuthRepository", "Error reading error body", e);
+                        }
+                    }
                     result.setValue(Result.error(errorMsg));
                 }
             }

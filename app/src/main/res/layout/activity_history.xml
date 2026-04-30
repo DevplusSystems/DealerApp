@@ -22,6 +22,7 @@
         app:layout_constraintGuide_percent="0.95" />
 
     <View
+        android:id="@+id/status_bar"
         android:layout_width="0dp"
         android:layout_height="@dimen/_40sdp"
         android:background="@color/colorlight"
@@ -67,6 +68,7 @@
     </androidx.appcompat.widget.Toolbar>
 
     <LinearLayout
+        android:id="@+id/search_container"
         android:layout_width="0dp"
         android:layout_height="@dimen/_45sdp"
         android:layout_marginTop="@dimen/_12sdp"
@@ -119,6 +121,7 @@
         app:layout_constraintTop_toBottomOf="@id/search_container">
 
         <ImageView
+            android:id="@+id/notfound_image"
             android:layout_width="@dimen/_250sdp"
             android:layout_height="@dimen/_250sdp"
             android:src="@drawable/notfound"
@@ -128,6 +131,7 @@
             app:layout_constraintTop_toTopOf="parent" />
 
         <TextView
+            android:id="@+id/nofound_text"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="@dimen/_16sdp"
@@ -142,6 +146,7 @@
             app:layout_constraintTop_toBottomOf="@id/notfound_image" />
 
         <TextView
+            android:id="@+id/sorry_text"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="@dimen/_8sdp"
