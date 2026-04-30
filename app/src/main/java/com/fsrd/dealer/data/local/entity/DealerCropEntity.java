@@ -1,6 +1,7 @@
 package com.fsrd.dealer.data.local.entity;
 
 import androidx.room.Entity;
+import androidx.room.Ignore;
 import androidx.room.PrimaryKey;
 import androidx.room.TypeConverters;
 
@@ -31,7 +32,7 @@ public class DealerCropEntity implements Serializable {
 
     @SerializedName("dealerCropVariety")
     private List<DealerCropVarietyEntity> dealerCropVariety;
-
+    @Ignore
     public DealerCropEntity() {
     }
 

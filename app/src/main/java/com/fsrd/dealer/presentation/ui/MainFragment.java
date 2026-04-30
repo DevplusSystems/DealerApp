@@ -1,12 +1,11 @@
 package com.fsrd.dealer.presentation.ui;
 
 import android.content.Context;
-import android.content.DialogInterface;
-import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
+import android.view.ViewGroup;
 import android.widget.Toast;
 
 import androidx.annotation.NonNull;
@@ -14,6 +13,7 @@ import androidx.annotation.Nullable;
 import androidx.navigation.NavController;
 import androidx.navigation.Navigation;
 import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
 
 import com.fsrd.dealer.Adapter.DealerCrop.CropGridAdapter;
 import com.fsrd.dealer.Adapter.DealerCrop.CropSubGridAdapter;
@@ -21,7 +21,6 @@ import com.fsrd.dealer.Adapter.DealerCrop.DealerCropCatAdapter;
 import com.fsrd.dealer.Model.GetDash.DealerCrop;
 import com.fsrd.dealer.Model.GetDash.DealerCropVariety;
 import com.fsrd.dealer.Model.GetDash.UserAddress;
-import com.fsrd.dealer.Model.UIColors;
 import com.fsrd.dealer.R;
 import com.fsrd.dealer.Utility.ItemAnimation;
 import com.fsrd.dealer.Utility.SessionManager;

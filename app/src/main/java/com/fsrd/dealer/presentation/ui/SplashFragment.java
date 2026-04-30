@@ -4,6 +4,7 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
+import android.view.ViewGroup;
 import android.view.animation.AlphaAnimation;
 import android.view.animation.Animation;
 
@@ -67,7 +68,7 @@ public class SplashFragment extends BaseFragment {
 
     private void navigateToNextScreen() {
         new android.os.Handler().postDelayed(() -> {
-            if (sessionManager.checkLogin()) {
+            if (sessionManager != null && sessionManager.checkLogin()){
                 navController.navigate(R.id.action_splashFragment_to_mainFragment);
             } else {
                 navController.navigate(R.id.action_splashFragment_to_signInFragment);

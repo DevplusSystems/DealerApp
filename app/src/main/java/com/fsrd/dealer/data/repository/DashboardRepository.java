@@ -8,6 +8,7 @@ import com.fsrd.dealer.data.local.dao.DealerCropDao;
 import com.fsrd.dealer.data.local.dao.ProvinceDao;
 import com.fsrd.dealer.data.local.entity.DealerCropEntity;
 import com.fsrd.dealer.data.local.entity.ProvinceEntity;
+import com.fsrd.dealer.data.model.Result;
 import com.fsrd.dealer.data.remote.api.ApiService;
 import com.fsrd.dealer.data.remote.model.BaseApiModel;
 import com.fsrd.dealer.data.remote.model.GetDash.GetDashboardData;

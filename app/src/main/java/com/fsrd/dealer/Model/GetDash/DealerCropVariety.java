@@ -9,7 +9,13 @@ import java.io.Serializable;
 import javax.annotation.Generated;
 
 @Generated("jsonschema2pojo")
-public class DealerCropVariety implements Serializable {
+public class DealerCropVariety implements Serializable
+{
+
+    @SerializedName("id")
+    @Expose
+    private Integer id;
+
     @SerializedName("varietyId")
     @Expose
     private Integer varietyId;
@@ -39,6 +45,14 @@ public class DealerCropVariety implements Serializable {
     @SerializedName("company")
     @Expose
     private String company;
+
+    public Integer getId() {
+        return id;
+    }
+
+    public void setId(Integer id) {
+        this.id = id;
+    }
 
     public Integer getVarietyId() {
         return varietyId;
@@ -126,6 +140,9 @@ public class DealerCropVariety implements Serializable {
         this.cropId = cropId;
         this.cropName = cropName;
         this.company = company;
+    }
+
+    public DealerCropVariety() {
     }
 }
 

@@ -19,7 +19,9 @@ import com.fsrd.dealer.Adapter.ProductSeacrhitem.ProductSeacrhItemAdapter;
 import com.fsrd.dealer.Model.GetDash.DealerCrop;
 import com.fsrd.dealer.Model.GetDash.DealerCropVariety;
 import com.fsrd.dealer.Model.UserModel.UserInfo;
+import com.fsrd.dealer.R;
 import com.fsrd.dealer.Utility.ItemAnimation;
+import com.fsrd.dealer.data.local.entity.DealerCropVarietyEntity;
 import com.fsrd.dealer.databinding.ActivityAddProductBinding;
 import com.fsrd.dealer.presentation.base.BaseFragment;
 import com.fsrd.dealer.presentation.viewmodel.DashboardViewModel;
@@ -58,7 +60,7 @@ public class AddProductFragment extends BaseFragment {
         super.onViewCreated(view, savedInstanceState);
         
         navController = Navigation.findNavController(view);
-        userInfo = (UserInfo) getArguments() != null ? (UserInfo) getArguments().getSerializable("userInfo") : null;
+        userInfo = getArguments() != null ? (UserInfo) getArguments().getSerializable("userInfo") : null;
 
         initializeData();
         setupClickListeners();
@@ -165,7 +167,7 @@ public class AddProductFragment extends BaseFragment {
     private List<DealerCropVariety> convertToDealerCropVarietyList(List<com.fsrd.dealer.data.local.entity.DealerCropVarietyEntity> entities) {
         List<DealerCropVariety> list = new ArrayList<>();
         if (entities != null) {
-            for (com.fsrd.dealer.data.local.entity.DealerCropVarietyEntity entity : entities) {
+            for (DealerCropVarietyEntity entity : entities) {
                 DealerCropVariety variety = new DealerCropVariety();
                 variety.setId(entity.getId());
                 variety.setVarietyId(entity.getVarietyId());

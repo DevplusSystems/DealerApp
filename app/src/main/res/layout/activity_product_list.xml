@@ -57,10 +57,8 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="@dimen/_50sdp"
-                android:fontFamily="@font/roboto_medium"
                 android:text="@string/prodout"
-                android:textColor="@color/black"
-                android:textSize="@dimen/_16ssp"
+                style="@style/TextXL.Bold"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toTopOf="parent" />
@@ -72,7 +70,7 @@
         android:layout_height="0dp"
         android:background="@drawable/farmerinfo_ly"
         android:orientation="vertical"
-        android:padding="@dimen/_24sdp"
+        android:padding="@dimen/_16sdp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -91,8 +89,8 @@
             android:layout_height="match_parent">
 
             <ImageView
-                android:layout_width="@dimen/_200sdp"
-                android:layout_height="@dimen/_200sdp"
+                android:layout_width="@dimen/_150sdp"
+                android:layout_height="@dimen/_150sdp"
                 android:src="@drawable/notfound"
                 app:layout_constraintBottom_toTopOf="@+id/nofound_text"
                 app:layout_constraintEnd_toEndOf="parent"
@@ -102,12 +100,9 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="@dimen/_16sdp"
-                android:fontFamily="@font/roboto_black"
+                android:layout_marginTop="@dimen/_12sdp"
                 android:text="@string/nofound"
-                android:textColor="@color/black"
-                android:textSize="@dimen/_20ssp"
-                android:textStyle="bold"
+                style="@style/TextHeader.Bold"
                 app:layout_constraintBottom_toTopOf="@+id/sorry_text"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
@@ -116,12 +111,9 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="@dimen/_8sdp"
-                android:fontFamily="@font/roboto_regular"
+                android:layout_marginTop="@dimen/_6sdp"
                 android:text="@string/sorry"
-                android:textColor="@color/black"
-                android:textSize="@dimen/_11ssp"
-                android:textStyle="bold"
+                style="@style/TextMedium"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/nofound_text" />

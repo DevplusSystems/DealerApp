@@ -11,7 +11,6 @@ import java.io.Serializable;
 import java.util.List;
 
 @Entity(tableName = "provinces")
-@TypeConverters(DistrictConverter.class)
 public class ProvinceEntity implements Serializable {
 
     @PrimaryKey

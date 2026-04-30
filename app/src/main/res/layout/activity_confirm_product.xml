@@ -65,10 +65,8 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="@dimen/_50sdp"
-                        android:fontFamily="@font/roboto_medium"
                         android:text="@string/confr"
-                        android:textColor="@color/black"
-                        android:textSize="@dimen/_18ssp"
+                        style="@style/TextHeader.Bold"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintStart_toStartOf="parent"
                         app:layout_constraintTop_toTopOf="parent" />
@@ -90,10 +88,8 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:fontFamily="@font/roboto_black"
                 android:text="@string/orderdetails"
-                android:textColor="@color/black"
-                android:textSize="@dimen/_16ssp" />
+                style="@style/TextXL.Bold" />
 
             <View
                 android:layout_width="match_parent"
@@ -113,7 +109,7 @@
                     android:background="@drawable/card_ly"
                     android:backgroundTint="#E6EDF6F0"
                     android:orientation="vertical"
-                    android:padding="@dimen/_16sdp">
+                    android:padding="@dimen/_12sdp">
 
                     <androidx.constraintlayout.widget.ConstraintLayout
                         android:layout_width="match_parent"
@@ -137,29 +133,26 @@
                                 android:id="@+id/txt_date"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:layout_marginStart="@dimen/_8sdp"
-                                android:fontFamily="@font/roboto_medium"
+                                android:layout_marginStart="@dimen/_6sdp"
                                 android:text="---------"
-                                android:textColor="@color/textcolor"
-                                android:textSize="@dimen/_17ssp" />
+                                style="@style/TextXL" />
                         </LinearLayout>
 
                         <Button
                             android:id="@+id/btn_edit"
                             android:layout_width="wrap_content"
-                            android:layout_height="@dimen/_35sdp"
+                            android:layout_height="@dimen/_30sdp"
                             android:background="@drawable/button"
                             android:clickable="true"
                             android:drawableStart="@drawable/ic_edit"
-                            android:drawablePadding="@dimen/_8sdp"
-                            android:fontFamily="@font/roboto_black"
+                            android:drawablePadding="@dimen/_6sdp"
                             android:gravity="center"
-                            android:paddingStart="@dimen/_8sdp"
-                            android:paddingEnd="@dimen/_8sdp"
+                            android:paddingStart="@dimen/_6sdp"
+                            android:paddingEnd="@dimen/_6sdp"
                             android:text="@string/edit"
                             android:textAllCaps="false"
                             android:textColor="@color/white"
-                            android:textSize="@dimen/_16ssp"
+                            style="@style/TextMedium.Bold"
                             app:layout_constraintEnd_toEndOf="parent"
                             app:layout_constraintTop_toTopOf="parent" />
                     </androidx.constraintlayout.widget.ConstraintLayout>
@@ -186,11 +179,9 @@
                             android:id="@+id/txt_name"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:layout_marginStart="@dimen/_8sdp"
-                            android:fontFamily="@font/roboto_medium"
+                            android:layout_marginStart="@dimen/_6sdp"
                             android:text="---------"
-                            android:textColor="@color/colorApp"
-                            android:textSize="@dimen/_17ssp" />
+                            style="@style/TextXL.Primary" />
                     </LinearLayout>
 
                     <View
@@ -219,11 +210,9 @@
                                 android:id="@+id/txt_cnic"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:layout_marginStart="@dimen/_8sdp"
-                                android:fontFamily="@font/roboto_medium"
+                                android:layout_marginStart="@dimen/_6sdp"
                                 android:text="----"
-                                android:textColor="@color/textcolor"
-                                android:textSize="@dimen/_13ssp" />
+                                style="@style/TextMedium" />
                         </LinearLayout>
 
                         <LinearLayout
@@ -241,11 +230,9 @@
                                 android:id="@+id/txt_phone"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:layout_marginStart="@dimen/_8sdp"
-                                android:fontFamily="@font/roboto_medium"
+                                android:layout_marginStart="@dimen/_6sdp"
                                 android:text="----"
-                                android:textColor="@color/textcolor"
-                                android:textSize="@dimen/_13ssp" />
+                                style="@style/TextMedium" />
                         </LinearLayout>
                     </LinearLayout>
 
@@ -271,11 +258,9 @@
                             android:id="@+id/txt_home"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:layout_marginStart="@dimen/_8sdp"
-                            android:fontFamily="@font/roboto_medium"
+                            android:layout_marginStart="@dimen/_6sdp"
                             android:text=""
-                            android:textColor="@color/textcolor"
-                            android:textSize="@dimen/_13ssp" />
+                            style="@style/TextMedium" />
                     </LinearLayout>
                 </LinearLayout>
 
@@ -283,7 +268,7 @@
                     android:id="@+id/listview"
                     android:layout_width="match_parent"
                     android:layout_height="0dp"
-                    android:layout_marginTop="@dimen/_24sdp" />
+                    android:layout_marginTop="@dimen/_16sdp" />
             </LinearLayout>
         </LinearLayout>
     </LinearLayout>
@@ -291,19 +276,18 @@
     <Button
         android:id="@+id/btn_pro"
         android:layout_width="0dp"
-        android:layout_height="@dimen/_50sdp"
-        android:layout_marginStart="@dimen/_60sdp"
-        android:layout_marginEnd="@dimen/_60sdp"
-        android:layout_marginBottom="@dimen/_24sdp"
-        android:layout_marginTop="@dimen/_16sdp"
+        android:layout_height="@dimen/_45sdp"
+        android:layout_marginStart="@dimen/_50sdp"
+        android:layout_marginEnd="@dimen/_50sdp"
+        android:layout_marginBottom="@dimen/_16sdp"
+        android:layout_marginTop="@dimen/_12sdp"
         android:background="@drawable/button"
         android:clickable="true"
         android:text="@string/proceed"
         android:textAllCaps="false"
         android:textColor="@color/white"
-        android:fontFamily="@font/roboto_black"
         android:gravity="center"
-        android:textSize="@dimen/_16ssp"
+        style="@style/TextXL.Bold"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="@id/guideline_end"
         app:layout_constraintStart_toStartOf="@id/guideline_start"

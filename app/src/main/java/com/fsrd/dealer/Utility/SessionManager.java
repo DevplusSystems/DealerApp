@@ -1,7 +1,6 @@
 package com.fsrd.dealer.Utility;
 
 import android.content.Context;
-import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.SharedPreferences.Editor;
 
@@ -69,7 +68,7 @@ public class SessionManager {
      * Create login session  KEY_ADMINNAME
      */
 
-    public void createLoginSession(String username) {
+    public void createLoginSession(Context context, String username) {
         // Storing login value as TRUE
         editor.putBoolean(IS_LOGIN, true);
         // Storing password in pref

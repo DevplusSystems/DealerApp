@@ -57,10 +57,8 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="@dimen/_50sdp"
-                android:fontFamily="@font/roboto_medium"
                 android:text="@string/addprod"
-                android:textColor="@color/black"
-                android:textSize="@dimen/_16ssp"
+                style="@style/TextXL.Bold"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toTopOf="parent" />
@@ -70,7 +68,7 @@
     <LinearLayout
         android:id="@+id/search_container"
         android:layout_width="0dp"
-        android:layout_height="@dimen/_45sdp"
+        android:layout_height="@dimen/_40sdp"
         android:layout_marginTop="@dimen/_8sdp"
         android:orientation="horizontal"
         app:layout_constraintEnd_toEndOf="@id/guideline_end"
@@ -87,9 +85,9 @@
 
             <ImageView
                 android:id="@+id/serimg"
-                android:layout_width="@dimen/_30sdp"
-                android:layout_height="@dimen/_25sdp"
-                android:layout_marginStart="@dimen/_8sdp"
+                android:layout_width="@dimen/_25sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:layout_marginStart="@dimen/_6sdp"
                 android:src="@drawable/search" />
 
             <com.google.android.material.textfield.TextInputEditText
@@ -98,17 +96,17 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:backgroundTint="@color/white"
-                android:fontFamily="@font/roboto_medium"
+                android:fontFamily="@font/roboto_regular"
                 android:hint="@string/secarch"
                 android:inputType="textEmailAddress"
-                android:textSize="@dimen/_13ssp" />
+                style="@style/TextMedium" />
 
             <ImageView
                 android:id="@+id/img_close"
-                android:layout_width="@dimen/_20sdp"
-                android:layout_height="@dimen/_20sdp"
-                android:layout_marginStart="@dimen/_8sdp"
-                android:layout_marginEnd="@dimen/_8sdp"
+                android:layout_width="@dimen/_18sdp"
+                android:layout_height="@dimen/_18sdp"
+                android:layout_marginStart="@dimen/_6sdp"
+                android:layout_marginEnd="@dimen/_6sdp"
                 android:src="@drawable/close" />
         </LinearLayout>
 
@@ -127,11 +125,11 @@
                 android:layout_height="wrap_content"
                 android:background="@drawable/card_ly"
                 android:backgroundTint="@color/grey_10"
-                android:fontFamily="@font/roboto_medium"
+                android:fontFamily="@font/roboto_regular"
                 android:text="@string/sech"
                 android:textAllCaps="false"
                 android:textColor="@color/colorApp"
-                android:textSize="@dimen/_13ssp" />
+                style="@style/TextMedium" />
         </LinearLayout>
     </LinearLayout>
 
@@ -157,8 +155,8 @@
 
         <ImageView
             android:id="@+id/notfound_image"
-            android:layout_width="@dimen/_200sdp"
-            android:layout_height="@dimen/_200sdp"
+            android:layout_width="@dimen/_150sdp"
+            android:layout_height="@dimen/_150sdp"
             android:src="@drawable/notfound"
             app:layout_constraintBottom_toTopOf="@+id/nofound_text"
             app:layout_constraintEnd_toEndOf="parent"
@@ -169,12 +167,9 @@
             android:id="@+id/nofound_text"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/_16sdp"
-            android:fontFamily="@font/roboto_black"
+            android:layout_marginTop="@dimen/_12sdp"
             android:text="@string/nofound"
-            android:textColor="@color/black"
-            android:textSize="@dimen/_20ssp"
-            android:textStyle="bold"
+            style="@style/TextHeader.Bold"
             app:layout_constraintBottom_toTopOf="@+id/sorry_text"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
@@ -184,12 +179,9 @@
             android:id="@+id/sorry_text"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/_8sdp"
-            android:fontFamily="@font/roboto_regular"
+            android:layout_marginTop="@dimen/_6sdp"
             android:text="@string/sorry"
-            android:textColor="@color/black"
-            android:textSize="@dimen/_11ssp"
-            android:textStyle="bold"
+            style="@style/TextMedium"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@id/nofound_text" />

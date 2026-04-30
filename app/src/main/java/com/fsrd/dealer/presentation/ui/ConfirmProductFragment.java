@@ -16,6 +16,7 @@ import com.fsrd.dealer.Adapter.CartAdapter.CartItemListAdapter;
 import com.fsrd.dealer.Model.CartItem;
 import com.fsrd.dealer.Model.SeedInventory.SaleDetails;
 import com.fsrd.dealer.Model.UserModel.UserInfo;
+import com.fsrd.dealer.R;
 import com.fsrd.dealer.Utility.ItemAnimation;
 import com.fsrd.dealer.databinding.ActivityConfirmProductBinding;
 import com.fsrd.dealer.presentation.base.BaseFragment;
@@ -49,7 +50,7 @@ public class ConfirmProductFragment extends BaseFragment {
         super.onViewCreated(view, savedInstanceState);
         
         navController = Navigation.findNavController(view);
-        userInfo = (UserInfo) getArguments() != null ? (UserInfo) getArguments().getSerializable("userInfo") : null;
+        userInfo = getArguments() != null ? (UserInfo) getArguments().getSerializable("userInfo") : null;
 
         initializeData();
         setupClickListeners();

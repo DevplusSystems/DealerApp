@@ -20,7 +20,6 @@ import androidx.navigation.Navigation;
 import com.fsrd.dealer.Model.GetDash.City;
 import com.fsrd.dealer.Model.GetDash.District;
 import com.fsrd.dealer.Model.GetDash.Province;
-import com.fsrd.dealer.Model.UIColors;
 import com.fsrd.dealer.Model.UserModel.UserInfo;
 import com.fsrd.dealer.R;
 import com.fsrd.dealer.Services.SharedPrefApi;
@@ -41,10 +40,6 @@ public class MySaleFragment extends BaseFragment {
     private Integer selectedspitem = 0;
     private Integer selectedChild = 0;
     private Integer selectedChilds = 0;
-    private static final int TIME_INTERVAL = 2000;
-    private long backPressedTime;
-
-    private SessionManager sessionManager;
     private SharedPrefApi sharedPrefApi;
 
     @Override
@@ -70,7 +65,7 @@ public class MySaleFragment extends BaseFragment {
     }
 
     private void initializeData() {
-        UserInfo farmerinfo = (UserInfo) getArguments() != null ? 
+        UserInfo farmerinfo = getArguments() != null ?
                 (UserInfo) getArguments().getSerializable("userInfo") : null;
 
         if (farmerinfo != null) {

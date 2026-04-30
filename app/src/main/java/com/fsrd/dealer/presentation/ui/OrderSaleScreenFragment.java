@@ -18,6 +18,7 @@ import com.fsrd.dealer.Model.CartItem;
 import com.fsrd.dealer.Model.SeedInventory.AddSaleRecord;
 import com.fsrd.dealer.Model.SeedInventory.SaleDetails;
 import com.fsrd.dealer.Model.UserModel.UserInfo;
+import com.fsrd.dealer.R;
 import com.fsrd.dealer.Utility.ItemAnimation;
 import com.fsrd.dealer.databinding.ActivityOrderSaleScreenBinding;
 import com.fsrd.dealer.presentation.base.BaseFragment;
@@ -53,9 +54,9 @@ public class OrderSaleScreenFragment extends BaseFragment {
         navController = Navigation.findNavController(view);
         type = getArguments() != null ? getArguments().getInt("type", 0) : 0;
         orderno = getArguments() != null ? getArguments().getString("orderno") : null;
-        addSaleRecord = (AddSaleRecord) getArguments() != null ? 
+        addSaleRecord = getArguments() != null ?
                 (AddSaleRecord) getArguments().getSerializable("items") : null;
-        userInfo = (UserInfo) getArguments() != null ? 
+        userInfo = getArguments() != null ?
                 (UserInfo) getArguments().getSerializable("userinfo") : null;
 
         initializeData();

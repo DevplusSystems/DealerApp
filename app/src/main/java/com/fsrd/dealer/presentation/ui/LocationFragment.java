@@ -52,7 +52,7 @@ public class LocationFragment extends BaseFragment implements OnMapReadyCallback
     public void onViewCreated(@NonNull View view, Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
-        addr = (UserAddress) getArguments() != null ? 
+        addr = (getArguments() != null) ?
                 (UserAddress) getArguments().getSerializable("addr") : null;
 
         if (addr != null) {

@@ -16,6 +16,7 @@ import com.fsrd.dealer.Adapter.Productout.ProductOutHistoryListAdapter;
 import com.fsrd.dealer.Adapter.Productout.ProductOutListAdapter;
 import com.fsrd.dealer.Model.SeedInventory.AddSaleRecord;
 import com.fsrd.dealer.Model.UIColors;
+import com.fsrd.dealer.R;
 import com.fsrd.dealer.Utility.ItemAnimation;
 import com.fsrd.dealer.databinding.ActivityOderDetailListBinding;
 import com.fsrd.dealer.presentation.base.BaseFragment;

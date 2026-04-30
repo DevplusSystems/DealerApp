@@ -27,7 +27,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        app:layout_constraintGuide_percent="0.08" />
+        app:layout_constraintGuide_percent="0.05" />
 
     <androidx.constraintlayout.widget.Guideline
         android:id="@+id/guideline_bottom"
@@ -38,18 +38,17 @@
 
     <ImageView
         android:id="@+id/logo"
-        android:layout_width="@dimen/_150sdp"
-        android:layout_height="@dimen/_140sdp"
-        android:layout_marginTop="@dimen/_16sdp"
+        android:layout_width="@dimen/_130sdp"
+        android:layout_height="@dimen/_100sdp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/guideline_top"
         app:srcCompat="@drawable/icon_applogin" />
 
     <ScrollView
         android:layout_width="0dp"
         android:layout_height="0dp"
-        android:layout_marginTop="@dimen/_16sdp"
+        android:layout_marginTop="@dimen/_20sdp"
         android:fillViewport="true"
         app:layout_constraintBottom_toTopOf="@+id/btn"
         app:layout_constraintEnd_toEndOf="@id/guideline_end"
@@ -74,7 +73,7 @@
                     android:text="@string/welcome"
                     android:textAllCaps="false"
                     android:textColor="@color/black"
-                    android:textSize="@dimen/_14ssp"
+                    android:textSize="@dimen/_12ssp"
                     android:textStyle="bold" />
 
                 <LinearLayout
@@ -90,18 +89,18 @@
                         android:text="@string/dealer"
                         android:textAllCaps="true"
                         android:textColor="@color/colorApp"
-                        android:textSize="@dimen/_18ssp"
+                        android:textSize="@dimen/_14ssp"
                         android:textStyle="bold" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginStart="@dimen/_8sdp"
+                        android:layout_marginStart="@dimen/_2sdp"
                         android:fontFamily="@font/roboto_black"
                         android:text="@string/app"
                         android:textAllCaps="true"
                         android:textColor="@color/black"
-                        android:textSize="@dimen/_18ssp"
+                        android:textSize="@dimen/_14ssp"
                         android:textStyle="bold" />
                 </LinearLayout>
 
@@ -121,7 +120,7 @@
                     android:fontFamily="@font/roboto_medium"
                     android:text="@string/signin"
                     android:textColor="@color/textcolor"
-                    android:textSize="@dimen/_16ssp" />
+                    android:textSize="@dimen/_12ssp" />
 
                 <View
                     android:layout_width="0dp"
@@ -134,7 +133,7 @@
                 android:id="@+id/ly_login"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="@dimen/_24sdp"
+                android:layout_marginTop="@dimen/_14sdp"
                 android:orientation="vertical">
 
                 <TextView
@@ -145,15 +144,15 @@
                     android:text="@string/registr"
                     android:textAlignment="center"
                     android:textColor="@color/black"
-                    android:textSize="@dimen/_13ssp" />
+                    android:textSize="@dimen/_12ssp" />
 
                 <LinearLayout
                     android:layout_width="match_parent"
-                    android:layout_height="@dimen/_50sdp"
+                    android:layout_height="@dimen/_40sdp"
                     android:background="@drawable/card_ly"
                     android:gravity="center"
                     android:orientation="horizontal"
-                    android:paddingEnd="@dimen/_8sdp">
+                    android:paddingEnd="@dimen/_6sdp">
 
                     <EditText
                         android:id="@+id/etemail"
@@ -171,11 +170,11 @@
                         android:text=""
                         android:textColor="@color/black"
                         android:textColorHint="@color/textcolor"
-                        android:textSize="@dimen/_16ssp" />
+                        android:textSize="@dimen/_12ssp" />
 
                     <ImageView
-                        android:layout_width="@dimen/_25sdp"
-                        android:layout_height="@dimen/_25sdp"
+                        android:layout_width="@dimen/_20sdp"
+                        android:layout_height="@dimen/_20sdp"
                         android:layout_marginStart="@dimen/_8sdp"
                         android:src="@drawable/ic_mail" />
                 </LinearLayout>
@@ -189,11 +188,11 @@
                     android:text="@string/Passward"
                     android:textAlignment="center"
                     android:textColor="@color/black"
-                    android:textSize="@dimen/_13ssp" />
+                    android:textSize="@dimen/_12ssp" />
 
                 <LinearLayout
                     android:layout_width="match_parent"
-                    android:layout_height="@dimen/_50sdp"
+                    android:layout_height="@dimen/_40sdp"
                     android:background="@drawable/card_ly"
                     android:gravity="center"
                     android:orientation="horizontal"
@@ -214,12 +213,12 @@
                         android:singleLine="true"
                         android:textColor="@color/black"
                         android:textColorHint="@color/textcolor"
-                        android:textSize="@dimen/_16ssp" />
+                        android:textSize="@dimen/_12ssp" />
 
                     <ImageView
                         android:id="@+id/show_pass_btn"
-                        android:layout_width="@dimen/_25sdp"
-                        android:layout_height="@dimen/_25sdp"
+                        android:layout_width="@dimen/_20sdp"
+                        android:layout_height="@dimen/_20sdp"
                         android:layout_marginStart="@dimen/_8sdp"
                         android:onClick="ShowHidePass"
                         android:src="@drawable/ic_visibility" />
@@ -229,7 +228,7 @@
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="@dimen/_16sdp">
+                android:layout_marginTop="@dimen/_12sdp">
 
                 <CheckBox
                     android:id="@+id/mucheck"
@@ -239,18 +238,19 @@
                     android:text="@string/remeber"
                     android:textAllCaps="false"
                     android:textColor="@color/black"
-                    android:textSize="@dimen/_13ssp"
+                    android:textSize="@dimen/_12ssp"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toTopOf="parent" />
 
                 <ImageView
                     android:id="@+id/txt_forget"
                     android:layout_width="wrap_content"
-                    android:layout_height="@dimen/_16sdp"
+                    android:layout_height="@dimen/_14sdp"
                     android:fontFamily="@font/roboto_regular"
                     android:src="@drawable/forget"
                     app:layout_constraintEnd_toEndOf="parent"
-                    app:layout_constraintTop_toTopOf="parent" />
+                    app:layout_constraintBottom_toBottomOf="@+id/mucheck"
+                    app:layout_constraintTop_toTopOf="@+id/mucheck" />
             </androidx.constraintlayout.widget.ConstraintLayout>
         </LinearLayout>
     </ScrollView>
@@ -258,9 +258,7 @@
     <Button
         android:id="@+id/btn"
         android:layout_width="0dp"
-        android:layout_height="@dimen/_50sdp"
-        android:layout_marginStart="@dimen/_16sdp"
-        android:layout_marginEnd="@dimen/_16sdp"
+        android:layout_height="@dimen/_35sdp"
         android:layout_marginBottom="@dimen/_16sdp"
         android:background="@drawable/button"
         android:clickable="true"
@@ -268,7 +266,7 @@
         android:gravity="center"
         android:text="@string/login"
         android:textColor="@color/white"
-        android:textSize="@dimen/_16ssp"
+        android:textSize="@dimen/_12ssp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="@id/guideline_end"
         app:layout_constraintStart_toStartOf="@id/guideline_start" />

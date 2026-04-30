@@ -4,8 +4,8 @@ import androidx.annotation.NonNull;
 import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;
 
+import com.fsrd.dealer.data.model.Result;
 import com.fsrd.dealer.data.remote.dto.LoginRequest;
-import com.fsrd.dealer.data.remote.dto.LoginResponse;
 import com.fsrd.dealer.data.remote.api.ApiService;
 import com.fsrd.dealer.data.remote.model.BaseApiModel;
 import com.fsrd.dealer.data.remote.model.Userdata;

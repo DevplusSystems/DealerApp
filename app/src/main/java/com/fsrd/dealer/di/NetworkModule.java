@@ -21,7 +21,7 @@ import retrofit2.converter.gson.GsonConverterFactory;
 @InstallIn(SingletonComponent.class)
 public class NetworkModule {
 
-    private static final String BASE_URL = "https://your-api-base-url.com/"; // Replace with actual base URL
+    private static final String BASE_URL = "https://sms.federalseed.gov.pk/api/"; // Replace with actual base URL
 
     @Provides
     @Singleton
